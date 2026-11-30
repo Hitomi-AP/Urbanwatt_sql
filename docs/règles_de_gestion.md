@@ -1,5 +1,5 @@
 
-## 3.1. Cardinalités et relations entre les tables
+# Cardinalités et relations entre les tables
 
 Les relations entre les tables permettent de définir les liens entre les différentes données de la base.
 
@@ -52,7 +52,7 @@ Les relations entre les tables permettent de définir les liens entre les diffé
 
 **Cardinalité :** Technicien (0-1,N) — Intervention 
 
-## 3.2. Normalisation de la base de données
+# Normalisation de la base de données
 
 La base de données est organisée selon les principes de la troisième forme normale (3FN).
 
