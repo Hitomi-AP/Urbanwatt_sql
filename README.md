@@ -78,7 +78,7 @@ psql -U postgres -d urbanwatt -f sql/01_schema.sql
 ### 6. Lancer l'API
 
 ```bash
-uv run uvicorn app.main:app 
+uv run uvicorn app.main:app
 ```
 
 ## API
@@ -91,7 +91,18 @@ uv run uvicorn app.main:app
 
 Documentation interactive : [http://localhost:8000/docs](http://localhost:8000/docs)
 
+
 ## Équipe
 
-- **Alexis Pires** – [@Hitomi-AP](https://github.com/Hitomi-AP)
-- **Ezechiel** – [@kotokou-eze](https://github.com/kotokou-eze)
+## **Alexis Pires** – [@Hitomi-AP](https://github.com/Hitomi-AP)
+
+- Installation d'environnement
+- Importation des données
+- Importation et gestion Docker
+- Création D'API
+- Création D'application web## **Ezechiel** – [@kotokou-eze](https://github.com/kotokou-eze)
+- Analyser & Modéliser
+- Documentation
+- Gestion des sauvegardes
+- Vérification des données
+-
