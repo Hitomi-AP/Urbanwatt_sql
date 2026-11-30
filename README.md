@@ -100,7 +100,10 @@ Documentation interactive : [http://localhost:8000/docs](http://localhost:8000/d
 - Importation des données
 - Importation et gestion Docker
 - Création D'API
-- Création D'application web## **Ezechiel** – [@kotokou-eze](https://github.com/kotokou-eze)
+- Création D'application web
+
+## **Ezechiel** – [@kotokou-eze](https://github.com/kotokou-eze)
+
 - Analyser & Modéliser
 - Documentation
 - Gestion des sauvegardes
