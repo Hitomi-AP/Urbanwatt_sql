@@ -78,7 +78,7 @@ psql -U postgres -d urbanwatt -f sql/01_schema.sql
 ### 6. Lancer l'API
 
 ```bash
-uv run uvicorn app.main:app --reload
+uv run uvicorn app.main:app 
 ```
 
 ## API
@@ -95,7 +95,3 @@ Documentation interactive : [http://localhost:8000/docs](http://localhost:8000/d
 
 - **Alexis Pires** – [@Hitomi-AP](https://github.com/Hitomi-AP)
 - **Ezechiel** – [@kotokou-eze](https://github.com/kotokou-eze)
-
----
-
-Projet pédagogique – EPSI Toulouse.
