@@ -94,7 +94,7 @@ Documentation interactive : [http://localhost:8000/docs](http://localhost:8000/d
 
 ## Équipe
 
-## **Alexis Pires** – [@Hitomi-AP](https://github.com/Hitomi-AP)
+### **Alexis Pires** – [@Hitomi-AP](https://github.com/Hitomi-AP)
 
 - Installation d'environnement
 - Importation des données
@@ -102,7 +102,7 @@ Documentation interactive : [http://localhost:8000/docs](http://localhost:8000/d
 - Création D'API
 - Création D'application web
 
-## **Ezechiel** – [@kotokou-eze](https://github.com/kotokou-eze)
+### **Ezechiel** – [@kotokou-eze](https://github.com/kotokou-eze)
 
 - Analyser & Modéliser
 - Documentation
