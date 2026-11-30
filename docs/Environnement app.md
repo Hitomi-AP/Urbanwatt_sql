@@ -1,3 +1,4 @@
+
 # Gestion des dépendances Python
 
 Pour le projet **URBANWATT**, nous utilisons **uv** pour gérer les dépendances et l'environnement Python.
@@ -44,7 +45,7 @@ uv add "fastapi[standard]" "psycopg[binary]"
 uv sync
 
 # Lancer l'application
-uv run fastapi dev main.py
+uv run fastapi dev app/main.py
 ```
 
 ## Conclusion
