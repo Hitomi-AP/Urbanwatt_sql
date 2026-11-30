@@ -5,10 +5,12 @@
 - Analyser & Modéliser
 - Documentation
 - Gestion des sauvegardes
+- Vérification des données
 
 ## Alexis
 
-- installation d'environnement
+- Installation d'environnement
 - Importation des données
-- Vérification des données
+- Importation et gestion Docker
 - Création D'API
+- Création D'application web
